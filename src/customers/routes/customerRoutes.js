@@ -3,6 +3,7 @@ const router = express.Router();
 const customerController = require('../controllers/customerController');
 
 router.post('/', customerController.createCustomer);
+router.get('/debts', customerController.getCustomersWithDebts);
 router.get('/', customerController.getAllCustomers);
 router.get('/:id', customerController.getCustomerById);
 router.put('/:id', customerController.updateCustomer);

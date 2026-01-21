@@ -50,6 +50,20 @@ exports.getAllCustomers = async (req, res) => {
   }
 };
 
+exports.getCustomersWithDebts = async (req, res) => {
+  try {
+    const customers = await Customer.find({ outstandingDebts: { $gt: 0 } })
+      .select('name contactInfo outstandingDebts')
+      .sort({ outstandingDebts: -1 });
+
+    logger.info(`Fetched ${customers.length} customers with outstanding debts`);
+    res.json(customers);
+  } catch (err) {
+    logger.error(`Error fetching customers with debts: ${err.message}`);
+    res.status(500).json({ message: 'Server error' });
+  }
+};
+
 exports.updateCustomer = async (req, res) => {
   const { error } = customerSchema.validate(req.body);
   if (error) return res.status(400).json({ message: error.details[0].message });

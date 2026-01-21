@@ -20,6 +20,7 @@ router.get('/summary/:orderId', paymentController.getPaymentSummary);
 router.get('/user/:userId', paymentController.getPaymentsByUser);
 
 // Fetch by relations and id
+router.get('/customer/:customerId', paymentController.getPaymentsByCustomer);
 router.get('/order/:orderId', paymentController.getPaymentsByOrder);
 router.get('/:id', paymentController.getPaymentById);
 

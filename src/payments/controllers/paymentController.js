@@ -77,11 +77,11 @@ exports.getPaymentById = async (req, res) => {
       .populate('order')
       .populate('customer')
       .populate('user', 'username role');
-    
+
     if (!payment) {
       return res.status(404).json({ message: 'Payment not found' });
     }
-    
+
     logger.info(`Payment fetched: ${req.params.id}`);
     res.json(payment);
   } catch (err) {
@@ -96,11 +96,25 @@ exports.getPaymentsByOrder = async (req, res) => {
       .populate('order')
       .populate('customer')
       .populate('user', 'username role');
-    
+
     logger.info(`Payments fetched for order: ${req.params.orderId}`);
     res.json(payments);
   } catch (err) {
     logger.error(`Error fetching payments: ${err.message}`);
+    res.status(500).json({ message: 'Server error' });
+  }
+};
+
+exports.getPaymentsByCustomer = async (req, res) => {
+  try {
+    const payments = await Payment.find({ customer: req.params.customerId })
+      .populate('user', 'username role')
+      .sort({ paymentDate: -1, createdAt: -1 });
+
+    logger.info(`Payments fetched for customer: ${req.params.customerId}`);
+    res.json(payments);
+  } catch (err) {
+    logger.error(`Error fetching customer payments: ${err.message}`);
     res.status(500).json({ message: 'Server error' });
   }
 };
@@ -157,17 +171,17 @@ exports.updatePayment = async (req, res) => {
 exports.getPaymentSummary = async (req, res) => {
   try {
     const orderId = req.params.orderId;
-    
+
     const order = await Order.findById(orderId).populate('chickenType');
     if (!order) {
       return res.status(404).json({ message: 'Order not found' });
     }
 
     const payments = await Payment.find({ order: orderId });
-    
+
     const totalPaid = payments.reduce((sum, payment) => sum + payment.paidAmount, 0);
     const totalDiscount = payments.reduce((sum, payment) => sum + payment.discount, 0);
-    
+
     const summary = {
       order: order,
       totalPrice: order.quantity * order.chickenType.price,
@@ -283,7 +297,7 @@ exports.deleteAllPayments = async (req, res) => {
   try {
     // Get all payments to update customer outstanding debts
     const payments = await Payment.find().populate('customer');
-    
+
     // Group payments by customer to calculate final outstanding
     const customerDebts = {};
     payments.forEach(payment => {

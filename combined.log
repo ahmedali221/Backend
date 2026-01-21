@@ -10436,3 +10436,40 @@
 {"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T12:49:50.761Z"}
 {"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T12:49:50.781Z"}
 {"level":"info","message":"Fetched customer with ID: 6947cb10ad9b73995efbec37","timestamp":"2026-01-06T12:49:54.066Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:17:20.609Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:17:20.801Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:17:20.924Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:17:21.091Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:17:31.512Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:17:31.705Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:17:31.821Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:17:31.971Z"}
+{"level":"info","message":"User 695d146692dfda66dca7dddb logged out","timestamp":"2026-01-06T14:18:11.003Z"}
+{"level":"info","message":"User admin logged in successfully","timestamp":"2026-01-06T14:18:15.587Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:18:15.841Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:18:15.965Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:18:16.062Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:18:16.181Z"}
+{"level":"info","message":"Fetched daily reports","timestamp":"2026-01-06T14:18:17.871Z"}
+{"level":"info","message":"All loadings fetched","timestamp":"2026-01-06T14:18:18.465Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:18:18.586Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:18:20.485Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:18:20.829Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:18:21.050Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:18:21.472Z"}
+{"level":"info","message":"Total loading amount calculated","timestamp":"2026-01-06T14:18:22.526Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:18:54.331Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:18:55.241Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:18:55.420Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:18:55.551Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-06T14:19:55.100Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-06T14:19:55.245Z"}
+{"level":"info","message":"All suppliers fetched - count: 1","timestamp":"2026-01-06T14:19:55.365Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-06T14:19:55.877Z"}
+{"level":"info","message":"User admin logged in successfully","timestamp":"2026-01-21T23:27:14.977Z"}
+{"level":"info","message":"Fetched all employee users","timestamp":"2026-01-21T23:27:15.308Z"}
+{"level":"info","message":"Fetched all customers","timestamp":"2026-01-21T23:27:15.461Z"}
+{"level":"info","message":"All suppliers fetched - count: 2","timestamp":"2026-01-21T23:27:15.541Z"}
+{"level":"info","message":"Fetched chicken types","timestamp":"2026-01-21T23:27:15.603Z"}
+{"level":"info","message":"Fetched 57 customers with outstanding debts","timestamp":"2026-01-21T23:27:18.232Z"}
+{"level":"info","message":"Payments fetched for customer: 696a909034cb160a02f5d81d","timestamp":"2026-01-21T23:27:23.138Z"}
